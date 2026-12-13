@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-labelledby="01_Khong_Gian_Luyen_Tap_THCS_title 01_Khong_Gian_Luyen_Tap_THCS_desc">
+  <title id="01_Khong_Gian_Luyen_Tap_THCS_title">KHÔNG GIAN — LUYỆN TẬP THCS</title>
+  <desc id="01_Khong_Gian_Luyen_Tap_THCS_desc">Logo vector của EDU SOFTWARE, nền trong suốt ngoài khung logo bo góc.</desc>
+  
+    <defs>
+      <linearGradient id="01_Khong_Gian_Luyen_Tap_THCS_panel" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#0645A5"/>
+        <stop offset="58%" stop-color="#0A58CA"/>
+        <stop offset="100%" stop-color="#071D49"/>
+      </linearGradient>
+      <linearGradient id="01_Khong_Gian_Luyen_Tap_THCS_edge" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#00B6FF"/>
+        <stop offset="55%" stop-color="#FFFFFF"/>
+        <stop offset="100%" stop-color="#77E5FF"/>
+      </linearGradient>
+      <linearGradient id="01_Khong_Gian_Luyen_Tap_THCS_gold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FFF3B2"/>
+        <stop offset="48%" stop-color="#FFD166"/>
+        <stop offset="100%" stop-color="#F59E0B"/>
+      </linearGradient>
+      <linearGradient id="01_Khong_Gian_Luyen_Tap_THCS_icon" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FFFFFF"/>
+        <stop offset="100%" stop-color="#00B6FF"/>
+      </linearGradient>
+      <filter id="01_Khong_Gian_Luyen_Tap_THCS_shadow" x="-25%" y="-25%" width="150%" height="160%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
+        <feOffset dy="7" result="offset"/>
+        <feComponentTransfer>
+          <feFuncA type="linear" slope="0.30"/>
+        </feComponentTransfer>
+        <feMerge>
+          <feMergeNode/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <filter id="01_Khong_Gian_Luyen_Tap_THCS_glow" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="6" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    
+  <!-- Background panel: the exterior canvas remains transparent. -->
+  <rect x="22" y="22" width="1396" height="376" rx="58" fill="url(#01_Khong_Gian_Luyen_Tap_THCS_panel)" stroke="url(#01_Khong_Gian_Luyen_Tap_THCS_edge)" stroke-width="9" filter="url(#01_Khong_Gian_Luyen_Tap_THCS_shadow)"/>
+  <rect x="35" y="35" width="1370" height="350" rx="47" fill="none" stroke="#FFFFFF" stroke-opacity=".20" stroke-width="2"/>
+  <path d="M45 320 C230 375 340 376 490 340 C740 280 1090 365 1393 293" fill="none" stroke="#00B6FF" stroke-opacity=".32" stroke-width="4"/>
+  <path d="M44 346 C220 398 370 398 515 364 C790 300 1130 392 1394 328" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="3"/>
+  <path d="M1110 45 C1235 35 1340 48 1395 95" fill="none" stroke="#77E5FF" stroke-opacity=".16" stroke-width="3"/>
+  <!-- Original vector symbol -->
+  
+    <g transform="translate(52 55)">
+      <circle cx="160" cy="155" r="136" fill="#FFFFFF" fill-opacity=".06" stroke="#8DEAFF" stroke-width="3" stroke-opacity=".55"/>
+      <circle cx="160" cy="155" r="118" fill="none" stroke="#7DD3FC" stroke-width="2" opacity=".35"/>
+      <g filter="url(#01_Khong_Gian_Luyen_Tap_THCS_shadow)">
+        <rect x="72" y="86" width="174" height="145" rx="20" fill="#0A2E73" stroke="#FFFFFF" stroke-width="8"/>
+        <rect x="86" y="102" width="145" height="110" rx="12" fill="#1557B8"/>
+        <g fill="none" stroke="#BDF5FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M103 130 l10 10 19 -24"/>
+          <path d="M103 174 l10 10 19 -24"/>
+        </g>
+        <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round">
+          <path d="M146 132 H212"/><path d="M146 176 H212"/>
+        </g>
+        <path d="M57 252 Q111 222 163 253 Q217 222 270 252 L270 294 Q216 265 163 296 Q111 265 57 294 Z"
+              fill="#F8FCFF" stroke="#8BDFFF" stroke-width="6"/>
+        <path d="M163 253 V296" stroke="#0A58CA" stroke-width="5"/>
+        <path d="M57 252 Q110 226 163 253 Q215 226 270 252" fill="none" stroke="#0A58CA" stroke-width="4"/>
+        <path d="M65 62 L153 24 L245 62 L153 100 Z" fill="#0A58CA" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M107 82 V102 Q153 128 200 102 V82" fill="#174FA6" stroke="#BCEEFF" stroke-width="5"/>
+        <path d="M245 62 V108" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+        <path d="M236 108 Q245 119 254 108 L249 137 H241 Z" fill="#F59E0B"/>
+      </g>
+      <path d="M26 275 Q6 259 23 236" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+      <path d="M280 282 Q304 272 295 244" fill="none" stroke="#00C8E8" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    
+  <path d="M414 84 V337" stroke="#00B6FF" stroke-width="4" stroke-opacity=".85"/>
+  <path d="M424 84 V337" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity=".28"/>
+  <!-- Parent brand label -->
+  <g>
+    <rect x="1174" y="62" width="196" height="45" rx="22" fill="#061B48" fill-opacity=".48" stroke="#00B6FF" stroke-opacity=".55" stroke-width="2"/>
+    <text x="1272" y="92" text-anchor="middle" fill="#EAF8FF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="1.1">EDU SOFTWARE</text>
+  </g>
+  <!-- Wordmark -->
+  <text x="472" y="148" fill="#F1F8FF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.1">KHÔNG GIAN</text>
+  <text x="468" y="239" fill="url(#01_Khong_Gian_Luyen_Tap_THCS_gold)" stroke="#6A3A00" stroke-opacity=".45" stroke-width="1.5" paint-order="stroke fill"
+        font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="78" font-weight="900" font-style="italic" letter-spacing=".2">LUYỆN TẬP THCS</text>
+  <rect x="470" y="276" width="790" height="59" rx="29" fill="#FFFFFF" fill-opacity=".13" stroke="#00B6FF" stroke-opacity=".72" stroke-width="2"/>
+  <text x="865" y="316" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="31" font-weight="650">Ôn tập  •  Luyện đề  •  Kiểm tra</text>
+  <!-- Signature-style edge accent -->
+  <path d="M1260 356 Q1322 375 1390 342" fill="none" stroke="#77E5FF" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+</svg>
